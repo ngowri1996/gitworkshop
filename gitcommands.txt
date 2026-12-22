@@ -1,0 +1,33 @@
+git init
+ls -l
+git status
+git --version
+python testing.py
+ls
+ls -l testing.py
+rm testing.py
+ls
+git init
+ls
+git init
+ls -l
+ls -a
+git status
+git add testing.py
+git status
+git rm --cached testing.py
+git status
+git add testing.py
+git status
+git commit -m ''added testing files''
+git commit -m "Added testing files"
+git status
+rm testing.py
+ls
+git status
+git restore testing.py
+git status
+git history
+git --help
+git history
+history
